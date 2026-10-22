@@ -26,6 +26,7 @@ PATH = [
     '/opt/homebrew/opt/curl/bin',  # curl brew bin
     *get_sub_paths('/opt/homebrew/', 'bin', 'sbin'),
     '/usr/local/cuda/bin',
+    '/usr/local/go/bin',
     *get_sub_paths('/usr/local/', 'bin', 'sbin'),
     *get_sub_paths('/usr/', 'bin', 'sbin'),
     *get_sub_paths('/', 'bin', 'sbin'),
