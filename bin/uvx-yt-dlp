@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+exec uvx --from "yt-dlp[default,curl-cffi]@latest" -- yt-dlp --cookies ~/.config/yt-dlp/.cookies.txt "$@"
+
